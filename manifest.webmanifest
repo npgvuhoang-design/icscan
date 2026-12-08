@@ -1,0 +1,37 @@
+{
+ "name": "ICScan PDF – Chuyển ảnh chụp thành PDF Scan",
+ "short_name": "ICScan PDF",
+ "lang": "vi",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#F4F3FA",
+ "theme_color": "#3B23A6",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "share_target": {
+  "action": "./index.html",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "files": [
+    {
+     "name": "images",
+     "accept": [
+      "image/*"
+     ]
+    }
+   ]
+  }
+ }
+}
